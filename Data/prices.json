@@ -9290,6 +9290,11 @@
       "timestamp": "2026-12-31 00:17:55 UTC",
       "energy_price_c_kwh": 24.00531,
       "feed_in_rate_c_kwh": 8.81751
+    },
+    {
+      "timestamp": "2026-12-31 07:39:37 UTC",
+      "energy_price_c_kwh": 32.62686,
+      "feed_in_rate_c_kwh": 7.80828
     }
   ]
 }
